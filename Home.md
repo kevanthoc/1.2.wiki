@@ -1,4 +1,5 @@
-# UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE
+![image](https://user-images.githubusercontent.com/105686218/169063263-fec46540-3f80-4755-af10-c6e466470348.png)        
+
 
 
 ## CARRERA DE ELECTRONICA Y AUTOMATIZACION
@@ -35,8 +36,9 @@ Objetivos Específicos
 4.-Realizar mediciones de circuitos básicas.
 
 5.-Analizar el comportamiento de toda clase de interruptores. 
+***
 
-Marco Teórico: 
+**Marco Teórico:** 
 
 Introducción 
 
